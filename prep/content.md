@@ -212,8 +212,13 @@ Cons:
 #  Invention ideas 
 
 * Portable hologram that can project humans as well as medium sized structures.
-Details: 
+Details: The hologram projector would be a small phone shaped and sized device that would have an input system powered by an ai. The ai would allow for commands to be inputted and these commands will determine the item or person that is being displayed on the hologram. The ai will have information already coded into it such as the max hologram size, therefore if someone attempts to create a hologram of a whole life sized skyscraper, the ai would not allow that to be created since it exceeds the size limit of what can be projected. The hologram would rely on a coherent light source, optics to split and direct light beams, a light-sensitive recording medium, and a stable setup to capture microscopic interference patterns. This tool would be used to attempt and lower the usage of cgi, which would ultimately lower the amount of funds needed to fully flesh out the movie. 
 
+*A body suit which makes you completely invisible through the lens of a camera 
+Details: The invisible body suit would replace the need for green body suits that need to constantly be edited so they would not appear the film recording. The body suit would rely on light bending optics which would alter its appearance in the perspective of a camera. These suits would make the film process in the creation of movies much faster since less editing would be needed. 
+
+*Film camera with a built in ai
+The ai film camera will have a built in ai which is programmed to give you suggestions on how to shoot certain scenes based on the environment that you are currently in. The ai will determine its suggestions by observing how the film is being shot and how the surroundings which are being shot in contribute to how everything apart of the film process works. This would make filming much more efficient because you would be able to attain quick, high quality suggestions at any time as long as the camera has power. 
 
 # Summary 
 
