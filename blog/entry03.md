@@ -1,7 +1,27 @@
 # Entry 3
-##### X/X/XX
+##### 12/20/26 
 
-Text
+#####  Content 
+Throughout these past few weeks I have been braintstorming various different ideas for part B of 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 [Previous](entry02.md) | [Next](entry04.md)
 
