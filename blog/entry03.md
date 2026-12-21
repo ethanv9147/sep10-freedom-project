@@ -1,13 +1,13 @@
 # Entry 3
 ##### 12/20/26 
 
-#####  Content 
+# Content 
 Throughout these past few weeks I have been brainstorming various different ideas for part B which include future invention ideas which are involved in the field of film production that I have been exploring for various weeks. Each of the inventions which I thought of for part B for very ambitious but with enough effort and thought, I believe that they can become film production technologies that can truly come to reality sooner than we think. Throughout blog 3 I will talk about the future innovations that I came up with, the sources that I used to come up with these innovations,  how I put all the info that I have obtained together to from an organized and appealing website, and what will be the future of the website that I creating. 
 
 
 
 
-##### Sources 
+# Sources 
 
 The sources which I used to come up with future innovations such as the portable hologram, invisible body suit , and the ai film camera were mainly from past projects which were made. 
 
@@ -25,14 +25,14 @@ My third source of inspiration was [Amari Gs website](https://amarig7238.github.
 
 
 
-##### Engineering Design Process 
+#Engineering Design Process 
 
 During the most recent days, I have organized all of my information into sections that will make individual pieces of information much easier to find. In addition to this I have added on to some of my information so I can ensure that anybody that goes on my website can be properly educated on the topic of film production once they are done reading through most of it. Now my next steps in my EDP (Engineering Design Process) is to begin creating my official website and successfully moving as well as organizing my information that is on github onto it. Although this part of my EDP may come with its challenges I will attempt to make my website as polished as possible by adding well contrasting colors, appealing but simple enough visuals, and well formatted information as well as visual examples that will keep whoever is reading the website engaged enough to read most of the website with minimal mental exhaustion. 
 
 
 
 
-##### Skills 
+# Skills 
 
 
 Here are some skills that I got from this part of creating my film production informational website: 
@@ -58,7 +58,7 @@ Originally I had thought I did not believe that I needed to put much depth becau
 
 
 
-##### Professionalism 
+# Professionalism 
 
 Through this project I am becoming much more structured when it comes to organization because when working on this project I realized that when information is easy to find you can learn at a much more efficient rate so when I applied this to my daily life I was able to get much more from various activities such as studying and researching. Finally, from my extensive research on my topic of film production, I am able to converse about film processes with others to a greater extent since I now know about technologies and film strategies which may not be widely known in the community of film fanatics.      
 
